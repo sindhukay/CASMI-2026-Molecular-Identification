@@ -1,0 +1,8 @@
+# Dependencies for casmi_pipeline.py
+# Install with: python -m pip install -r requirements.txt
+numpy
+pandas
+pyarrow
+rdkit
+scikit-learn
+threadpoolctl
