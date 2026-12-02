@@ -69,3 +69,40 @@ Evaluate larger candidate sets.
 Data Usage
 
 The project uses competition data subject to Enveda CASMI 2026 rules. Original datasets and restricted competition-derived artifacts are not redistributed in this repository.
+
+
+## How to Run
+
+This project requires authorized access to the Enveda
+CASMI 2026 competition dataset.
+
+### 1. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Run the molecular-ranking pipeline
+
+In an authorized Kaggle environment:
+
+```bash
+python casmi_pipeline.py \
+  --train-parquet /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/train.parquet \
+  --formula C19H24N4O2 \
+  --adduct '[M+H]+'
+```
+
+### 3. Review the results
+
+The script prints development-set tuning results
+and held-out molecular-ranking accuracy.
+
+The standalone script has not yet been tested
+end to end independently of the Kaggle notebook.
+
+### Data Restrictions
+
+Competition data is not included in this repository.
+Users must obtain authorized access through Kaggle
+and comply with the competition's data-use rules.
